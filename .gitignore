@@ -1,0 +1,21 @@
+# ===== MyBlogSpace Git Ignore =====
+
+# Environment and configuration
+.env
+
+# Local development
+.DS_Store
+Thumbs.db
+
+# Cache / temp files
+*.log
+*.tmp
+
+# Uploads and user-generated content
+uploads/
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.bak
+*.swp
